@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التواصل | ديوان الشعر العربي</title>
+    <style>
+        :root {
+            --bg-main: #090d16;
+            --bg-card: #111827;
+            --bg-input: #0b101b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --gold: #eab308;
+            --gold-soft: rgba(234, 179, 8, 0.14);
+            --border: #1e293b;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.85;
+        }
+        nav {
+            background-color: rgba(9, 13, 22, 0.96);
+            border-bottom: 1px solid var(--border);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        nav ul {
+            list-style-type: none; margin: 0; padding: 10px 14px;
+            display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
+        }
+        nav ul li a {
+            display: block; color: var(--text-main); text-decoration: none;
+            padding: 8px 14px; border-radius: 10px; font-weight: 700; font-size: 0.92em;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            background-color: var(--gold-soft); color: #fde047;
+        }
+        header {
+            background: radial-gradient(circle at top, #1e1b4b 0%, #090d16 74%);
+            padding: 46px 20px; text-align: center; border-bottom: 1px solid var(--border);
+        }
+        header h1 { margin: 0; font-size: 2.1em; color: #ffffff; }
+        header p { margin: 10px auto 0; max-width: 680px; color: var(--text-muted); }
+        .container { max-width: 720px; margin: 32px auto; padding: 0 16px; }
+        .form-card {
+            background-color: var(--bg-card); border: 1px solid var(--border);
+            border-radius: 14px; padding: 26px;
+        }
+        .form-group { margin-bottom: 16px; }
+        label { display: block; font-weight: 700; margin-bottom: 7px; color: #fde68a; }
+        input, select, textarea {
+            width: 100%; padding: 12px; border-radius: 10px;
+            border: 1px solid var(--border); background-color: var(--bg-input);
+            color: var(--text-main); font-family: inherit; font-size: 0.96em;
+        }
+        button {
+            width: 100%; padding: 13px; border: none; border-radius: 10px;
+            background-color: var(--gold); color: #090d16; font-weight: 800;
+            font-size: 1em; cursor: pointer;
+        }
+        .back-btn {
+            display: inline-block; margin-top: 20px; text-decoration: none;
+            color: #fde047; font-weight: 700;
+        }
+        footer {
+            background-color: #060910; border-top: 1px solid var(--border);
+            color: var(--text-muted); text-align: center; padding: 20px; margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الشعر والعَروض</a></li>
+            <li><a href="buhoor.html">بحور الشعر (١٦)</a></li>
+            <li><a href="poets.html">الشعراء</a></li>
+            <li><a href="famous.html">أشهر القصائد</a></li>
+            <li><a href="sultan.html">أعمال سلطان</a></li>
+            <li><a href="contact.html" class="active">التواصل</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>نموذج التواصل</h1>
+        <p>إرسال رسالة أو مشاركة رأي أو أبيات شعرية</p>
+    </header>
+
+    <div class="container">
+        <div class="form-card">
+            <form action="#" method="post" onsubmit="alert('تم إرسال رسالتك بنجاح.'); return false;">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" name="name" placeholder="اكتب اسمك" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="section">القسم المفضل</label>
+                    <select id="section" name="section">
+                        <option value="about">الشعر وعلم العَروض</option>
+                        <option value="buhoor">بحور الشعر</option>
+                        <option value="poets">الشعراء وفطاحلة الشعر</option>
+                        <option value="famous">أشهر قصائد العرب</option>
+                        <option value="sultan">أعمال سلطان</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="msg">الرسالة أو المشاركة</label>
+                    <textarea id="msg" name="msg" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                </div>
+
+                <button type="submit">إرسال</button>
+            </form>
+        </div>
+
+        <a href="index.html" class="back-btn">العودة إلى الصفحة الرئيسية</a>
+    </div>
+
+    <footer>ديوان الشعر العربي وبحوره &copy; 2026</footer>
+</body>
+</html>

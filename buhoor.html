@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بحور الشعر العربي | ديوان الشعر العربي</title>
+    <style>
+        :root {
+            --bg-main: #090d16;
+            --bg-card: #111827;
+            --bg-soft: #172033;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --gold: #eab308;
+            --gold-soft: rgba(234, 179, 8, 0.14);
+            --border: #1e293b;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.85;
+        }
+        nav {
+            background-color: rgba(9, 13, 22, 0.96);
+            border-bottom: 1px solid var(--border);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        nav ul {
+            list-style-type: none; margin: 0; padding: 10px 14px;
+            display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;
+        }
+        nav ul li a {
+            display: block; color: var(--text-main); text-decoration: none;
+            padding: 8px 14px; border-radius: 10px; font-weight: 700; font-size: 0.92em;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            background-color: var(--gold-soft); color: #fde047;
+        }
+        header {
+            background: radial-gradient(circle at top, #1e1b4b 0%, #090d16 74%);
+            padding: 46px 20px; text-align: center; border-bottom: 1px solid var(--border);
+        }
+        header h1 { margin: 0; font-size: 2.1em; color: #ffffff; }
+        header p { margin: 10px auto 0; max-width: 700px; color: var(--text-muted); }
+        .container { max-width: 1140px; margin: 30px auto; padding: 0 16px; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+        .bahr-box {
+            background-color: var(--bg-card); border: 1px solid var(--border);
+            border-radius: 14px; padding: 18px;
+        }
+        .bahr-box h2 { margin: 0 0 8px; color: #fde047; font-size: 1.12em; }
+        .bahr-box p { margin: 0 0 10px; color: var(--text-muted); font-size: 0.92em; }
+        .tafeela {
+            background-color: var(--bg-soft); border-right: 3px solid var(--gold);
+            padding: 7px 10px; border-radius: 6px; font-size: 0.86em;
+            font-weight: 700; color: #fde68a;
+        }
+        .back-btn {
+            display: inline-block; margin-top: 24px; text-decoration: none;
+            background-color: var(--gold); color: #090d16; font-weight: 800;
+            padding: 10px 18px; border-radius: 10px;
+        }
+        footer {
+            background-color: #060910; border-top: 1px solid var(--border);
+            color: var(--text-muted); text-align: center; padding: 20px; margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الشعر والعَروض</a></li>
+            <li><a href="buhoor.html" class="active">بحور الشعر (١٦)</a></li>
+            <li><a href="poets.html">الشعراء</a></li>
+            <li><a href="famous.html">أشهر القصائد</a></li>
+            <li><a href="sultan.html">أعمال سلطان</a></li>
+            <li><a href="contact.html">التواصل</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>جميع بحور الشعر العربي (١٦ بحراً)</h1>
+        <p>شرح تفصيلي لتفعيلات وإيقاع كل بحر من بحور الشعر العربي</p>
+    </header>
+
+    <div class="container">
+        <div class="grid-4">
+            <div class="bahr-box"><h2>١. بحر الطويل</h2><p>سيد البحور وأكثرها استعمالاً، فخم وممتد النفس، يلائم الحكمة والفخر والقصص.</p><div class="tafeela">فَعُولُنْ مَفَاعِيلُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>٢. بحر المديد</h2><p>قليل الاستعمال قديماً، يتميز بامتداد نغمه وهدوء إيقاعه وتوازنه.</p><div class="tafeela">فَاعِلَاتُنْ فَاعِلُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>٣. بحر البسيط</h2><p>منبسط الإيقاع واضح الجرس، يجمع بين القوة والمرونة في الفخر والمدح والشكوى.</p><div class="tafeela">مُسْتَفْعِلُنْ فَاعِلُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>٤. بحر الوافر</h2><p>موفور الحركات عذب الموسيقى، يلائم العاطفة والوجدان والعتاب والفخر.</p><div class="tafeela">مُفَاعَلَتُنْ مُفَاعَلَتُنْ فَعُولُنْ</div></div>
+            <div class="bahr-box"><h2>٥. بحر الكامل</h2><p>غني بالتنوع والإيقاع، يجمع بين الجزالة والانسيابية ويصلح لمختلف الأغراض.</p><div class="tafeela">مُتَفَاعِلُنْ (ثلاث مرات في الشطر)</div></div>
+            <div class="bahr-box"><h2>٦. بحر الهزج</h2><p>خفيف النغم قصير النفس، يُستخدم غالباً مجزوءاً في المقطوعات الخفيفة.</p><div class="tafeela">مَفَاعِيلُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>٧. بحر الرجز</h2><p>واضح وسهل النظم، سُمّي «مطية الشعراء» لكثرة تصرفه وقربه من النبض المباشر.</p><div class="tafeela">مُسْتَفْعِلُنْ (ثلاث مرات في الشطر)</div></div>
+            <div class="bahr-box"><h2>٨. بحر الرمل</h2><p>سلس الإيقاع موسيقي الجرس، يكثر في النصوص الوجدانية والغنائية.</p><div class="tafeela">فَاعِلَاتُنْ (ثلاث مرات في الشطر)</div></div>
+            <div class="bahr-box"><h2>٩. بحر السريع</h2><p>سريع الإيقاع محكم السبك، يجمع بين الإيجاز وقوة العبارة في الوصف والحكمة.</p><div class="tafeela">مُسْتَفْعِلُنْ مُسْتَفْعِلُنْ مَفْعُولُ</div></div>
+            <div class="bahr-box"><h2>١٠. بحر المنسرح</h2><p>منساب سريع الانتقال، يبرز فيه وضوح المعنى وتتابع الفكرة دون تكلف.</p><div class="tafeela">مُسْتَفْعِلُنْ مَفْعُولَاتُ مُسْتَفْعِلُنْ</div></div>
+            <div class="bahr-box"><h2>١١. بحر الخفيف</h2><p>خفيف متوازن على الأذن، يجمع بين الرقة والرصانة في الحكم والوصف والغزل.</p><div class="tafeela">فَاعِلَاتُنْ مُسْتَفْعِلُنْ فَاعِلَاتُنْ</div></div>
+            <div class="bahr-box"><h2>١٢. بحر المضارع</h2><p>نادر الورود في الشعر العربي، يتميز بإيقاع خاص متماوج.</p><div class="tafeela">مَفَاعِيلُنْ فَاعِ لَاتُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>١٣. بحر المقتضب</h2><p>قليل الاستعمال في القصائد الكلاسيكية، يعتمد على إيقاع مضغوط ومحدد.</p><div class="tafeela">مَفْعُولَاتُ مُسْتَفْعِلُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>١٤. بحر المجتث</h2><p>قصير ومختصر، يكثر مجزوءاً وله مسحة موسيقية لطيفة في المقاطع القصيرة.</p><div class="tafeela">مُسْتَفْعِلُنْ فَاعِلَاتُنْ (مكررة)</div></div>
+            <div class="bahr-box"><h2>١٥. بحر المتقارب</h2><p>متلاحق التفعيلات سريع النبض، يبعث على الحماسة والعزم والاندفاع.</p><div class="tafeela">فَعُولُنْ (أربع مرات في الشطر)</div></div>
+            <div class="bahr-box"><h2>١٦. بحر المتدارك</h2><p>أضافه الأخفش على بحور الخليل، يتميز بالحيوية ووضوح النبض في القديم والحديث.</p><div class="tafeela">فَاعِلُنْ (أربع مرات في الشطر)</div></div>
+        </div>
+
+        <a href="index.html" class="back-btn">العودة إلى الصفحة الرئيسية</a>
+    </div>
+
+    <footer>ديوان الشعر العربي وبحوره &copy; 2026</footer>
+</body>
+</html>

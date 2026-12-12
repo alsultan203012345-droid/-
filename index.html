@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ديوان الشعر العربي | الرئيسية</title>
+    <style>
+        :root {
+            --bg-main: #090d16;
+            --bg-card: #111827;
+            --bg-card-hover: #172033;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --gold: #eab308;
+            --gold-soft: rgba(234, 179, 8, 0.14);
+            --border: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.9;
+        }
+
+        nav {
+            background-color: rgba(9, 13, 22, 0.96);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(8px);
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 14px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        nav ul li a {
+            display: block;
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.92em;
+            transition: all 0.2s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: var(--gold-soft);
+            color: #fde047;
+        }
+
+        header {
+            background: radial-gradient(circle at top, #1e1b4b 0%, #090d16 74%);
+            padding: 62px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.4em;
+            color: #ffffff;
+        }
+
+        header p {
+            max-width: 720px;
+            margin: 14px auto 0;
+            color: var(--text-muted);
+            font-size: 1.08em;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 34px auto;
+            padding: 0 16px;
+        }
+
+        .section-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-head h2 {
+            margin: 0;
+            color: #fde047;
+            font-size: 1.45em;
+        }
+
+        .section-head span {
+            color: var(--text-muted);
+            font-size: 0.9em;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(230px, 1fr));
+            gap: 18px;
+        }
+
+        @media (max-width: 860px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .branch-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .branch-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(234, 179, 8, 0.55);
+            background-color: var(--bg-card-hover);
+        }
+
+        .branch-card h3 {
+            margin: 0 0 8px;
+            color: #ffffff;
+            font-size: 1.18em;
+        }
+
+        .branch-card p {
+            margin: 0 0 18px;
+            color: var(--text-muted);
+            font-size: 0.94em;
+        }
+
+        .open-link {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            background-color: var(--gold);
+            color: #090d16;
+            font-weight: 800;
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 0.92em;
+            transition: opacity 0.2s ease;
+        }
+
+        .open-link:hover {
+            opacity: 0.9;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin-top: 32px;
+        }
+
+        .gallery figure {
+            margin: 0;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery figcaption {
+            padding: 11px 14px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 0.92em;
+        }
+
+        footer {
+            background-color: #060910;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 44px;
+            font-size: 0.92em;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="about.html">عن الشعر والعَروض</a></li>
+            <li><a href="buhoor.html">بحور الشعر (١٦)</a></li>
+            <li><a href="poets.html">الشعراء</a></li>
+            <li><a href="famous.html">أشهر القصائد</a></li>
+            <li><a href="sultan.html">أعمال سلطان</a></li>
+            <li><a href="contact.html">التواصل</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>ديوان الشعر العربي وبحوره</h1>
+        <p>منصة أدبية متكاملة تتفرع إلى صفحات مستقلة لكل قسم: علم العَروض، البحور الستة عشر، الشعراء، أشهر القصائد، وأعمال سلطان</p>
+    </header>
+
+    <div class="container">
+        <div class="section-head">
+            <h2>أقسام الديوان المتفرعة</h2>
+            <span>اختر القسم للانتقال إلى صفحته المستقلة</span>
+        </div>
+
+        <div class="grid-3">
+            <div class="branch-card">
+                <div>
+                    <h3>١. الشعر وعلم العَروض</h3>
+                    <p>تعريف الشعر العربي، قواعد الكتابة العروضية، أركان القصيدة، وأغراض الشعر.</p>
+                </div>
+                <a href="about.html" class="open-link">دخول القسم</a>
+            </div>
+
+            <div class="branch-card">
+                <div>
+                    <h3>٢. جميع بحور الشعر (١٦)</h3>
+                    <p>عرض مفصل لجميع البحور الشعرية الستة عشر مع تفعيلاتها وشرح إيقاع كل بحر.</p>
+                </div>
+                <a href="buhoor.html" class="open-link">دخول القسم</a>
+            </div>
+
+            <div class="branch-card">
+                <div>
+                    <h3>٣. الشعراء وفطاحلة الشعر</h3>
+                    <p>امرؤ القيس، أحمد شوقي، المتنبي، جرير، الفرزدق، الأخطل، أبو تمام، عنترة، وفطاحلة الشعر.</p>
+                </div>
+                <a href="poets.html" class="open-link">دخول القسم</a>
+            </div>
+
+            <div class="branch-card">
+                <div>
+                    <h3>٤. أشهر قصائد العرب</h3>
+                    <p>مختارات خالدة من المعلقات والقصائد العربية البارزة عبر العصور.</p>
+                </div>
+                <a href="famous.html" class="open-link">دخول القسم</a>
+            </div>
+
+            <div class="branch-card">
+                <div>
+                    <h3>٥. أعمال سلطان</h3>
+                    <p>عرض جانبي مختصر لقصائد سلطان ووصفها الموجز.</p>
+                </div>
+                <a href="sultan.html" class="open-link">دخول القسم</a>
+            </div>
+
+            <div class="branch-card">
+                <div>
+                    <h3>٦. نموذج التواصل</h3>
+                    <p>إرسال رسالة أو مشاركة رأي أو أبيات شعرية عبر النموذج.</p>
+                </div>
+                <a href="contact.html" class="open-link">فتح النموذج</a>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <figure>
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="الكتابة الأدبية">
+                <figcaption>صناعة الشعر وضبط الوزن والقافية</figcaption>
+            </figure>
+            <figure>
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80" alt="الدواوين والكتب">
+                <figcaption>دواوين الشعر ومراجع علم العَروض</figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <footer>
+        ديوان الشعر العربي وبحوره &copy; 2026
+    </footer>
+
+</body>
+</html>
